@@ -1,0 +1,10 @@
+.DS_Store
+*.bak
+.~*.lock
+.pio/
+.vscode/.browse.c_cpp.db*
+firmware/.pio/
+build/
+*.o
+*.elf
+*.bin
